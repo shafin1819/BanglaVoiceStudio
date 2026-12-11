@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+*.apk
+.idea/
+__pycache__/
+bvs_data/
